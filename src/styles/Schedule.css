@@ -1,0 +1,84 @@
+.schedule{
+    padding:80px 10%;
+    background:#f7f9fc;
+}
+
+.schedule h2{
+    text-align:center;
+    color:#00629B;
+    font-size:38px;
+    margin-bottom:50px;
+}
+
+.timeline{
+    max-width:950px;
+    margin:0 auto;
+}
+
+.timeline-item{
+    display:flex;
+    align-items:flex-start;
+    gap:30px;
+    margin-bottom:30px;
+}
+
+.timeline-time{
+    width:180px;
+    background:#00629B;
+    color:#fff;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+    font-size:16px;
+    flex-shrink:0;
+}
+
+.timeline-content{
+    flex:1;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.timeline-content h3{
+    color:#003B5C;
+    margin-bottom:12px;
+    font-size:22px;
+}
+
+.timeline-content p{
+    color:#555;
+    line-height:1.7;
+    margin:0;
+}
+
+.timeline-item:hover .timeline-content{
+    transform:translateY(-3px);
+    transition:.3s;
+}
+
+@media(max-width:768px){
+
+.schedule{
+    padding:60px 20px;
+}
+
+.timeline-item{
+    flex-direction:column;
+}
+
+.timeline-time{
+    width:100%;
+}
+
+.timeline-content{
+    width:100%;
+}
+
+.schedule h2{
+    font-size:30px;
+}
+
+}

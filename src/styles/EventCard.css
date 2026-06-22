@@ -1,0 +1,70 @@
+.event-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.event-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.event-content{
+    padding:22px;
+}
+
+.category{
+    display:inline-block;
+    padding:7px 16px;
+    border-radius:20px;
+    color:white;
+    font-size:14px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.category.technical{
+    background:#2563eb;
+}
+
+.category.professional{
+    background:#16a34a;
+}
+
+.category.interactive{
+    background:#ea580c;
+}
+
+.event-content h3{
+    margin:15px 0;
+    color:#003B5C;
+}
+
+.event-content p{
+    color:#555;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.register-btn{
+    width:100%;
+    background:#00629B;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.register-btn:hover{
+    background:#004d75;
+}
